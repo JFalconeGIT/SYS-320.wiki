@@ -14,15 +14,16 @@ Another prominent Linux distribution is Fedora, which is based on the **Red Hat*
 
 The most commonly used shell in Linux systems is the Bourne-again shell, or Bash. The Bash shell is based on the Bourne shell, also known as **sh.** A shell is, in essence, a user interface. Most often, it is used to refer to a text-based interface, also called a command-line interface (CLI). Scripts are often used to automate repetitive tasks. They can be run interactively or non-interactively (meaning with or without user input) and can be shared with others. 
 
+Allows multiple comments and use of loops. This allows for more of an automated process. 
 ***
 
 ## Windows 
 
-Windows is a group of user-friendly mostly graphical operating system families developed by Microsoft. Microsoft developed the NT kernel and based its OS on DOS. That is why writing commands for Windows differs from Unix-based systems. 
+Windows is a group of user-friendly mostly graphical operating system families developed by Microsoft. Microsoft developed the NT kernel and based its OS on DOS. That is why writing commands for Windows differs from Unix-based systems. Graphical Operating Systems are usually more limited, so this lead Windows to produce PowerShell. 
 
 ### Windows PowerShell
 
-PowerShell is a cross-platform task automation and configuration solution that is made up of a command-line shell, a scripting language, and a configuration management framework. PowerShell is the new Microsoft shell that combines the old CMD functionality with a new scripting/cmdlet instruction set. 
+PowerShell is a cross-platform task automation and configuration solution that is made up of a command-line shell, a scripting language, and a configuration management framework. PowerShell is the new Microsoft shell that combines the old **CMD** functionality with a new scripting/cmdlet instruction set. 
 
 ***
 
